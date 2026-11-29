@@ -1,9 +1,9 @@
 <table>
   <tr>
     <td>
-      <img width="175px" src="https://media.tenor.com/oTeBa4EVepMAAAAM/business-cat-working.gif?optimize=medium" title="Me, Working." alt="cute cat getting some work done" />
+      <img width="175px" src="https://media.tenor.com/oTeBa4EVepMAAAAM/business-cat-working.gif" title="Me, Working." alt="cute cat getting some work done" />
     </td>
-    <td>
+    <td align="top">
       <ins style="font-size:16px">
         <b>My name is Logan, and I enjoy problem solving</b>
       </ins>
