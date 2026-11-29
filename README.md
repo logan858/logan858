@@ -1,9 +1,5 @@
 <div width="100%">
-  <!-- <img width="35%" align="left" src="https://images-cdn.exchange.art/qshqgr0cjqmr5phD1tK-3gnohYWmfcXwx6VWnk27o38?ext=fastly&optimize=medium" title="Me, Working." alt="cute cat getting some work done" /> -->
-  <div>
-    <img width="100px" align="left" src="https://media.tenor.com/oTeBa4EVepMAAAAM/business-cat-working.gif?optimize=medium" title="Me, Working." alt="cute cat getting some work done" />
-    
-  </div>
+  <img width="175px" align="left" src="https://media.tenor.com/oTeBa4EVepMAAAAM/business-cat-working.gif?optimize=medium" title="Me, Working." alt="cute cat getting some work done" />
 
   <div>
     <ins style="font-size:16px">
